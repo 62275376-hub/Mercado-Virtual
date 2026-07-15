@@ -1,0 +1,33 @@
+# Mercado-Virtual
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moshoqueque Pro</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; margin: 0; padding: 0; }
+        .header { background: #27ae60; color: white; padding: 20px; text-align: center; }
+        .puesto { background: white; margin: 10px; padding: 15px; border-radius: 10px; display: flex; align-items: center; gap: 15px; border: 1px solid #ddd; }
+        .puesto img { width: 60px; height: 60px; border-radius: 50%; background: #ccc; }
+        button { padding: 10px; border-radius: 5px; border: none; background: #f39c12; color: white; font-weight: bold; }
+        .footer { position: fixed; bottom: 0; width: 100%; background: white; display: flex; justify-content: space-around; padding: 15px; border-top: 2px solid #ccc; }
+    </style>
+</head>
+<body>
+    <div class="header"><h1>🍎 Moshoqueque Pro</h1></div>
+    <div class="puesto">
+        <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Luchita" alt="img">
+        <div><h3>La Sazón de Luchita</h3><p>Menú criollo</p><button onclick="alert('Añadido')">Añadir</button></div>
+    </div>
+    <div class="puesto">
+        <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Pedro" alt="img">
+        <div><h3>Verduras de Pedro</h3><p>Fresco del día</p><button onclick="alert('Añadido')">Añadir</button></div>
+    </div>
+    <div class="footer">
+        <button onclick="alert('Carrito: 0')">🛒 Carrito</button>
+        <button onclick="alert('Ayuda: 999-999')">❓ Ayuda</button>
+        <button onclick="alert('Procesando pago...')" style="background:#27ae60;">PAGAR</button>
+    </div>
+</body>
+</html>
